@@ -2,8 +2,8 @@
 
 Página para descarregar: https://gravador.rodriguestech.cz
 
-- Versão: 1.0.6
-- SHA-256: `e8be47ec333c8235fd2fdaf04ef0e3301d1e5911ecb5244477223ac609c66a8c`
+- Versão: 1.1.0
+- SHA-256: `d518c6c285a41bdf35f0d0942d5e86e5e94abcca3b86d6145512b01e30659324`
 
 Só está aqui o instalador. O código-fonte é privado.
 
